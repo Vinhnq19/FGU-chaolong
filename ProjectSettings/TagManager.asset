@@ -6,15 +6,16 @@ TagManager:
   tags:
   - Coin
   - Trap
+  - NPC
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Ground
   - Water
   - UI
-  - 
-  - 
+  - Player
+  - NPC
   - 
   - 
   - 
@@ -42,4 +43,10 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: NPC
+    uniqueID: 3402104227
+    locked: 0
+  - name: Player
+    uniqueID: 3066848767
     locked: 0

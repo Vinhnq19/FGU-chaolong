@@ -6,6 +6,7 @@ using UnityEngine;
 public class CoinCollect : MonoBehaviour
 {
     private int score = 0;
+    private int trapDetected = 0;
     public TextMeshProUGUI scoreText;
     void OnTriggerEnter2D(Collider2D other)
     {
@@ -20,10 +21,12 @@ public class CoinCollect : MonoBehaviour
         if (other.CompareTag("Trap"))
         {
             score--;
+            trapDetected++;
+
+            if (trapDetected == 3) Destroy(gameObject);
+            Destroy(other.gameObject);
             Debug.Log("Trap hit! Score: " + score);
             scoreText.text = "Score: " + score;
-            Destroy(other.gameObject);
-            Destroy(gameObject);
         }
     }
 }
